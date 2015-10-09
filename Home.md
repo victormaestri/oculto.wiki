@@ -4,10 +4,10 @@ Projeto apenas de teste e estudos para um gerenciador da famosa brincadeira de a
 
 ## // GERADOR DE LISTA PARA AMIGO OCULTO.
 
-**1. Cadastro de pessoas para participar;**   
+**1. Cadastro de pessoas para participar;**  
     1.1. Nome e sobrenome;  
     1.2. Email;  
-    1.3. Sexo;
+    1.3. Sexo;  
 **2. Login para acesso a lista de participantes;**  
     2.1. Cadastro de grupos;  
     2.2. Convidar amigos para o grupo via e-mail;  
