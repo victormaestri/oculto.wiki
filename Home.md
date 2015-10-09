@@ -2,7 +2,7 @@ Welcome to the oculto wiki!
 
 Projeto apenas de teste e estudos para um gerenciador da famosa brincadeira de amigo secreto.
 
-# // GERADOR DE LISTA PARA AMIGO OCULTO.
+## // GERADOR DE LISTA PARA AMIGO OCULTO.
 
 **1. Cadastro de pessoas para participar;  
 2. Login para acesso a lista de participantes;  **
@@ -16,4 +16,4 @@ Projeto apenas de teste e estudos para um gerenciador da famosa brincadeira de a
     3.1. usuário - Lista de desejos dos participantes;  
     3.2. usuário - Confirmação do presente (a pessoa confirma que já comprou o presente para o seu amigo oculto);  
 
-# // SORTEIO SERÁ AUTOMÁTICO COM A DATA PROGRAMADA.
+## // SORTEIO SERÁ AUTOMÁTICO COM A DATA PROGRAMADA.
